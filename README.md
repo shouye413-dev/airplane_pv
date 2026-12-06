@@ -575,6 +575,19 @@ A: 用 `--width 960 --height 540` 降低回读带宽，或关掉画中画 `--no-
 
 ---
 
+## 发布到 GitHub
+
+仓库里带了发布脚本，需要一个有 `repo` 权限的 Personal Access Token
+（[settings/tokens](https://github.com/settings/tokens)）：
+
+```bash
+GITHUB_TOKEN=ghp_xxx GITHUB_USER=你的用户名 bash tools/publish_github.sh
+```
+
+脚本会调 API 建仓库、加 remote、推送，推完把 token 从 `.git/config` 里抹掉。
+`REPO_NAME` / `PRIVATE` / `DESCRIPTION` 三个环境变量可选，默认开源、仓库名
+`airplane_pv`。
+
 ## 开发
 
 ```bash

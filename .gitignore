@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行时状态（本机存档 / 标定，每台机器各自一份）
+save.json
+calibration.json
+
+# MediaPipe 中文路径影子目录（本机 junction，不是源码）
+.mp_shim/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# 临时调试产物
+_*.py
+_*.png
+!selftest_out/*.png
+
+# Windows 设备名残留（命令行重定向 `> CON` 会在目录里留下同名设备节点）
+CON
+PRN
+AUX
+NUL
+COM[1-9]
+LPT[1-9]
